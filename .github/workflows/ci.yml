@@ -1,0 +1,11 @@
+name: CI
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_API_KEY: AIzaSyxoiGFfWd3hjOkYRBMeyyMDHqJ38aRUhR4
+      SLACK_WEBHOOK: https://hooks.slack.com/services/SND8DUDD4/67KD6FLEE/R3pzh84KpLMcNfAQLKHu7qnQ
+    steps:
+      - uses: actions/checkout@a81bbbf8298c0fa03ea29cdc473d45769f953675
+      - run: echo "build"
